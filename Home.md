@@ -17,3 +17,5 @@ Esta configuración se puede exportar a un fichero por si tiene varios archivos 
 Puede rellenar todos los datos del registro de tipo 1 en el programa. Para ello, desde la ventana principal haga click en Opciones -> Rellenar datos de Tipo 1... <br><br>
 Si desea rellenar algunos campos más tarde con otra aplicación de gestoría, puede dejarlos en blanco.
 Al igual que con la configuración de columnas anterior, puede exportar estos datos a un fichero e importarlos de nuevo para futuros usos.
+## Descargar Lector Excel
+Para descargar el programa, diríjase al apartado de Releases, haciendo click en [este enlace](https://github.com/marcod30/Lector-Excel/releases).
